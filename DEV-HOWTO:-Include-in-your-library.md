@@ -1,0 +1,27 @@
+Just create a new ressources file in your values folder and define the required information.
+
+You can also find a sample in one of my other open source projects here: [LINK](https://github.com/mikepenz/AnimatedGridView/blob/master/library/src/main/res/values/info_strings.xml)
+
+###Sample *_strings.xml (ActionBarSherlock)
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- If you include it in your own library use this pattern: define_* -->
+    <!-- If it should be included in the AboutLibraries lib use this pattern: define_int_* -->
+    <string name="define_ActionBarSherlock"></string>
+    <string name="library_ActionBarSherlock_author">Jake Wharton</string>
+    <string name="library_ActionBarSherlock_authorWebsite">http://jakewharton.com/</string>
+    <string name="library_ActionBarSherlock_libraryName">ActionBarSherlock</string>
+    <string name="library_ActionBarSherlock_libraryDescription">ActionBarSherlock is an standalone library 
+designed to facilitate the use of the action bar design pattern across all versions of Android through a single
+ API.</string>
+    <string name="library_ActionBarSherlock_libraryVersion">4.3.1</string>
+    <string name="library_ActionBarSherlock_libraryWebsite">http://actionbarsherlock.com/</string>
+    <!-- Possible values right now: apache_2_0, mit, bsd_2, bsd_3 -->
+    <string name="library_ActionBarSherlock_licenseId">apache_2_0</string>
+    <!-- you still can define the license within your library definition, but it is recommend to use the id -->
+    <!-- possible fields for a custom license: *_licenseVersion, *_licenseLink, *_licenseContent -->
+    <string name="library_ActionBarSherlock_isOpenSource">true</string>
+    <string name="library_ActionBarSherlock_repositoryLink">https://github.com/JakeWharton/ActionBarSherlock</string>
+</resources>
+```
