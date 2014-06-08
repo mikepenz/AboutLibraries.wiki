@@ -1,7 +1,7 @@
 ##Welcome to the AboutLibraries wiki!
 
 #####For application developers:
-How to use the fragment
+[How to use as fragment](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Fragment)
 
 How to use the activity
 
