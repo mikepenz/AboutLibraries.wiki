@@ -4,7 +4,7 @@
 * [How to use as activity](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Activity)
 * [How to activate the about-this-app section](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Activate-the-about-this-app-section)
 * [How to do some custom stuff](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Custom)
-
+* [How to add a new license](https://github.com/mikepenz/AboutLibraries/wiki/HOWTODEV-Add-new-license)
 
 ***
 
