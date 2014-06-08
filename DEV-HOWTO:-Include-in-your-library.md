@@ -2,6 +2,10 @@ Just create a new ressources file in your values folder and define the required 
 
 You can also find a sample in one of my other open source projects here: [LINK](https://github.com/mikepenz/AnimatedGridView/blob/master/library/src/main/res/values/info_strings.xml)
 
+For those familiar with pull requests. Just try and create a pull request for your favorite library,
+with some luck (and perhaps a small description in your pull request :D) the dev will include it.
+If not you can create the pull request at the AboutLibraries repo. See the note over here: LINK
+
 ###Sample *_strings.xml (ActionBarSherlock)
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
