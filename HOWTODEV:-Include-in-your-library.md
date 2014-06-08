@@ -4,7 +4,7 @@ You can also find a sample in one of my other open source projects here: [LINK](
 
 For those familiar with pull requests. Just try and create a pull request for your favorite library,
 with some luck (and perhaps a small description in your pull request :D) the dev will include it.
-If not you can create the pull request at the AboutLibraries repo. See the note over here: LINK
+If not you can create the pull request at the AboutLibraries repo. See the note over here: [LINK](https://github.com/mikepenz/AboutLibraries/wiki/HOWTODEV:-Include-definition-file-into-AboutLibraries)
 
 ###Sample *_strings.xml (ActionBarSherlock)
 ```xml
