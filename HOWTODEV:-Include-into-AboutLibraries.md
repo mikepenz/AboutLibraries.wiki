@@ -1,10 +1,13 @@
-Just create a new ressources file in your values folder and define the required information.
+This step is very similar to the "Include into your library" step.
 
-You can also find a sample in one of my other open source projects here: [LINK](https://github.com/mikepenz/AnimatedGridView/blob/master/library/src/main/res/values/info_strings.xml)
+Please just do this step after you've tried to include the definition file in the library
+the file is for. [SEE HERE](https://github.com/mikepenz/AboutLibraries/wiki/HOWTODEV:-Include-in-your-library)
 
-For those familiar with pull requests. Just try and create a pull request for your favorite library,
-with some luck (and perhaps a small description in your pull request :D) the dev will include it.
-If not you can create the pull request at the AboutLibraries repo. See the note over here: LINK
+If you tried it via a pull request but the author doesn't update the project anymore or
+if the author rejected the pull request follow following steps.
+They are equal, just with a tiny difference: change *define_* to *define_int_*
+
+And create a pull request here.
 
 ###Sample *_strings.xml (ActionBarSherlock)
 ```xml
@@ -12,7 +15,7 @@ If not you can create the pull request at the AboutLibraries repo. See the note 
 <resources>
     <!-- If you include it in your own library use this pattern: define_* -->
     <!-- If it should be included in the AboutLibraries lib use this pattern: define_int_* -->
-    <string name="define_ActionBarSherlock"></string>
+    <string name="define_int_ActionBarSherlock"></string>
     <string name="library_ActionBarSherlock_author">Jake Wharton</string>
     <string name="library_ActionBarSherlock_authorWebsite">http://jakewharton.com/</string>
     <string name="library_ActionBarSherlock_libraryName">ActionBarSherlock</string>
