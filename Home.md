@@ -3,7 +3,7 @@
 #####For application developers:
 [How to use as fragment](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Fragment)
 
-How to use the activity
+[How to use as activity](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Activity)
 
 How to create a custom activity
 
