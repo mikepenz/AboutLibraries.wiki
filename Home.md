@@ -1,13 +1,9 @@
 #####For application developers:
-[Include in your application](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Include)
-
-[How to use as fragment](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Fragment)
-
-[How to use as activity](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Activity)
-
-[How to activate the about-this-app section](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Activate-the-about-this-app-section)
-
-[How to do some custom stuff](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Custom)
+* [Include in your application](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Include)
+* [How to use as fragment](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Fragment)
+* [How to use as activity](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Activity)
+* [How to activate the about-this-app section](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Activate-the-about-this-app-section)
+* [How to do some custom stuff](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Custom)
 
 
 ***
