@@ -1,4 +1,6 @@
 #####For application developers:
+[Include in your application](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Include)
+
 [How to use as fragment](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Fragment)
 
 [How to use as activity](https://github.com/mikepenz/AboutLibraries/wiki/HOWTO:-Activity)
