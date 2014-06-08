@@ -1,13 +1,17 @@
-Welcome to the AboutLibraries wiki!
+##Welcome to the AboutLibraries wiki!
 
-For application developers:
+#####For application developers:
 How to use the fragment
 How to use the activity
 How to create a custom activity
 
-For library developers and contributors:
+***
+
+#####For library developers and contributors:
 How to include a definition file in a library
 How to add a definition file in the AboutLibraries library
 
-Screenshots of the auto-generated activiy
+***
+
+#####Screenshots of the auto-generated activiy
 [Screenshots](https://github.com/mikepenz/AboutLibraries/wiki/Screenshots)
