@@ -12,6 +12,10 @@
 * [How to add a definition file in the AboutLibraries library](https://github.com/mikepenz/AboutLibraries/wiki/HOWTODEV:-Include-into-AboutLibraries)
 * [How to add a new license](https://github.com/mikepenz/AboutLibraries/wiki/HOWTODEV-Add-new-license)
 
+***
+
+#####Libs which are compatible already
+* [Here's a complete list]
 
 ***
 
