@@ -15,7 +15,7 @@
 ***
 
 #####Libs which are compatible already
-* [Here's a complete list]
+* [Here's a complete list](https://github.com/mikepenz/AboutLibraries/wiki/Compatible-Libs)
 
 ***
 
