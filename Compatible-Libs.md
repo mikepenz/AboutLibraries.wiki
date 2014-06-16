@@ -1,8 +1,9 @@
 #####Libs which are natively supported
-* AboutLibraries - aboutlibraries
-* AnimatedHeaderGridView - animatedheadergridview
-* Crouton (pull request pending)
-* FButton (pull request pending)
+* AboutLibraries - aboutlibraries - https://github.com/mikepenz/AboutLibraries
+* AnimatedHeaderGridView - animatedheadergridview - https://github.com/mikepenz/AnimatedGridView
+* EditMail - editmail - https://github.com/rekire/EditMail
+* Crouton (pull request pending) - https://github.com/keyboardsurfer/Crouton
+* FButton (pull request pending) - https://github.com/hoang8f/android-flat-button
 
 #####Libs which are contained in the library:
 * ActionBarSherlock - actionbarsherlock
