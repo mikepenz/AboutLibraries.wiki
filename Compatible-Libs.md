@@ -8,6 +8,7 @@ The list can be read like this: (name) - (key) - (link)
 * FButton (pull request pending) - https://github.com/hoang8f/android-flat-button
 
 #####Libs which are contained in the library:
+* ActionBarPullToRefresh - actionbarpulltorefresh - https://github.com/chrisbanes/ActionBar-PullToRefresh
 * ActionBarSherlock - actionbarsherlock - https://github.com/JakeWharton/ActionBarSherlock
 * ActiveAndroid - activeandroid - https://github.com/pardom/ActiveAndroid
 * AndroidBetterPickers - androidbetterpickers - https://github.com/derekbrameyer/android-betterpickers
