@@ -3,6 +3,8 @@ This step is very similar to the "Include into your library" step.
 Please just do this step after you've tried to include the definition file in the library
 the file is for. [SEE HERE](https://github.com/mikepenz/AboutLibraries/wiki/HOWTODEV:-Include-in-your-library)
 
+For the lazy ones here i've created a tiny tool to build the definition files: [Definition-File-Builder](http://def-builder.mikepenz.com/)
+
 If you tried it via a pull request but the author doesn't update the project anymore or
 if the author rejected the pull request follow following steps.
 They are equal, just with a tiny difference: change *define_* to *define_int_*
