@@ -6,7 +6,7 @@ Right now i've included just a few licenses like Apache 2.0, MIT, BSD but if
 you need more licenses it's always possible to add them.
 
 If you need a new license you can also add it yourself via a pull request. You can
-find a sample in the [library itself](https://github.com/mikepenz/AboutLibraries/blob/master/library/src/main/res/values/license_apache_2_0_strings.xml), or because it's easier to read here's a sample:
+find a sample in the [library itself](https://github.com/mikepenz/AboutLibraries/blob/master/library/src/main/res/values/license_apache_2_0_strings.xml), or because it's easier to read here's also a sample:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
