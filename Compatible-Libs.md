@@ -6,6 +6,7 @@ The list can be read like this: (name) - (key) - (link)
 * EditMail - editmail - https://github.com/rekire/EditMail
 * Crouton (pull request pending) - https://github.com/keyboardsurfer/Crouton
 * FButton (pull request pending) - https://github.com/hoang8f/android-flat-button
+* PostOffice - postoffice - https://github.com/r0adkll/PostOffice
 
 #####Libs which are contained in the library:
 * ActionBarPullToRefresh - actionbarpulltorefresh - https://github.com/chrisbanes/ActionBar-PullToRefresh
