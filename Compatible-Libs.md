@@ -3,6 +3,7 @@ The list can be read like this: (name) - (key) - (link)
 #####Libs which are natively supported
 * AboutLibraries - aboutlibraries - https://github.com/mikepenz/AboutLibraries
 * AnimatedHeaderGridView - animatedheadergridview - https://github.com/mikepenz/AnimatedGridView
+* ckChangeLog - ckchangelog - https://github.com/cketti/ckChangeLog
 * EditMail - editmail - https://github.com/rekire/EditMail
 * Crouton (pull request pending) - https://github.com/keyboardsurfer/Crouton
 * FButton (pull request pending) - https://github.com/hoang8f/android-flat-button
