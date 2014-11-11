@@ -19,6 +19,17 @@ bundle.putBoolean(Libs.BUNDLE_VERSION, true);
 //Display the library license (OPTIONAL
 bundle.putBoolean(Libs.BUNDLE_LICENSE, true);
 
+
+//----------
+//ADVANCED STUFF:
+//NOTE: This is how you can modify a specific library definition during runtime (OPTIONAL)
+HashMap<String, HashMap<String, String>> libsModification = new HashMap<String, HashMap<String, String>>();
+HashMap<String, String> modifyAboutLibraries = new HashMap<String, String>();
+modifyAboutLibraries.put("name", "_AboutLibraries");
+libsModification.put("aboutlibraries", modifyAboutLibraries);
+bundle.putSerializable(Libs.BUNDLE_LIBS_MODIFICATION, libsModification);
+//----------
+
 //Create a new Fragment (you can do this where ever you want
 Fragment fragment = new LibsFragment();
 //Set the arguments
