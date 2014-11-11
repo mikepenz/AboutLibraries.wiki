@@ -6,13 +6,13 @@ The AboutLibraries Library is pushed to [Maven Central], so you just need to add
 
 ```javascript
 dependencies {
-	compile 'com.tundem.aboutlibraries:library:3.0.1@aar'
+	compile 'com.mikepenz.aboutlibraries:library:X.Y.Z@aar'
 }
 ```
 
 The project is now deployed to the main central maven. So for all main versions no extra step is required.
 
-For the hackers here. If there are snapshot releases (i think they are equal to beta software) you have to add the following to your `build.gradle`. It is also required to use the specific SNAPSHOT version. (Right now the newest release is the above mentioned version 3.0.0)
+For the hackers here. If there are snapshot releases (i think they are equal to beta software) you have to add the following to your `build.gradle`. It is also required to use the specific SNAPSHOT version. (Right now the newest release is the above mentioned version 4.3.0)
 
 ```javascript
 maven { 
