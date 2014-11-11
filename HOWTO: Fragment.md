@@ -10,10 +10,9 @@ You can see how it's done in the following sample:
 Bundle bundle = new Bundle();
 //Pass the fields of your application to the lib so it can find all external lib information
 bundle.putStringArray(Libs.BUNDLE_FIELDS, Libs.toStringArray(R.string.class.getFields()));
-//Define the libs you want (only those who don't include the information, and are managed by the 
-AboutLibraries library) (OPTIONAL if all used libraries offer the information or are AutoDetected)
-bundle.putStringArray(Libs.BUNDLE_LIBS, new String[]{"AndroidIconify", "ActiveAndroid", "FButton", "Crouton", 
-"HoloGraphLibrary", "ShowcaseView", "NineOldAndroids", "AndroidViewpagerIndicator"});
+//Define the libs you want (only those which don't include the information, and are not autoDetected) 
+//(OPTIONAL if all used libraries offer the information, or are autoDetected)
+bundle.putStringArray(Libs.BUNDLE_LIBS, new String[]{"AndroidIconify", "ActiveAndroid", "FButton", "Crouton", "HoloGraphLibrary", "ShowcaseView", "NineOldAndroids", "AndroidViewpagerIndicator"});
 
 //Display the library version (OPTIONAL)
 bundle.putBoolean(Libs.BUNDLE_VERSION, true);
