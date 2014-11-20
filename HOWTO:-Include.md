@@ -2,7 +2,7 @@ Right now the easiest method to include the AboutLibraries library in your appli
 as maven dependency in AndroidStudio.
 
 ###Using Maven
-The AboutLibraries Library is pushed to [Maven Central], so you just need to add the following dependency to your `build.gradle`.
+The AboutLibraries Library is pushed to [Maven Central](http://search.maven.org/#search|ga|1|g%3A%22com.mikepenz.aboutlibraries%22), so you just need to add the following dependency to your `build.gradle`.
 
 ```javascript
 dependencies {
