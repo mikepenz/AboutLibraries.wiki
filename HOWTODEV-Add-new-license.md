@@ -1,8 +1,8 @@
-With the version 2.0.0 of the AboutLibraries library i've added a "license" file.
+With the version 2.0.0 of the AboutLibraries library I've added a "license" file.
 Now it's possible to define licenses once, give them an identifier and reference
 them over and over in the definition files of the libraries.
 
-Right now i've included just a few licenses like Apache 2.0, MIT, BSD but if
+Right now I've included just a few licenses like Apache 2.0, MIT, BSD but if
 you need more licenses it's always possible to add them.
 
 If you need a new license you can also add it yourself via a pull request. You can
