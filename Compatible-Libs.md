@@ -1,64 +1,68 @@
-The list can be read like this: (name) - (key) - (link)
+# Libs which are natively supported
 
-#####Libs which are natively supported
-* AboutLibraries - aboutlibraries - https://github.com/mikepenz/AboutLibraries
-* AnimatedHeaderGridView - animatedheadergridview - https://github.com/mikepenz/AnimatedGridView
-* ckChangeLog - ckchangelog - https://github.com/cketti/ckChangeLog
-* EditMail - editmail - https://github.com/rekire/EditMail
-* Crouton (pull request pending) - https://github.com/keyboardsurfer/Crouton
-* FButton (pull request pending) - https://github.com/hoang8f/android-flat-button
-* PostOffice - postoffice - https://github.com/r0adkll/PostOffice
+Name | Key | Link
+---- | --- | ----
+AboutLibraries | aboutlibraries | https://github.com/mikepenz/AboutLibraries
+AnimatedHeaderGridView | animatedheadergridview | https://github.com/mikepenz/AnimatedGridView
+ckChangeLog | ckchangelog | https://github.com/cketti/ckChangeLog
+EditMail | editmail | https://github.com/rekire/EditMail
+Crouton | (pull request pending) | https://github.com/keyboardsurfer/Crouton
+FButton | (pull request pending) | https://github.com/hoang8f/android-flat-button
+PostOffice | postoffice | https://github.com/r0adkll/PostOffice
 
-#####Libs which are contained in the library:
-* ActionBarPullToRefresh - ActionBarPullToRefresh - https://github.com/chrisbanes/ActionBar-PullToRefresh
-* ActionBarSherlock - ActionBarSherlock - https://github.com/JakeWharton/ActionBarSherlock
-* ActiveAndroid - ActiveAndroid - https://github.com/pardom/ActiveAndroid
-* Android Times Square - AndroidTimesSquare - https://github.com/square/android-times-square
-* ViewPagerIndicator - AndroidViewPagerIndicator - https://github.com/JakeWharton/Android-ViewPagerIndicator
-* Butterknife - Butterknife - https://github.com/JakeWharton/butterknife
-* Crouton - Crouton - https://github.com/keyboardsurfer/Crouton
-* Dagger - Dagger - https://github.com/square/dagger
-* Eventbus - Eventbus - https://github.com/greenrobot/EventBus
-* FButton - FButton - https://github.com/hoang8f/android-flat-button
-* FloatingActionButton - FloatingActionButton - https://github.com/makovkastar/FloatingActionButton
-* HoloGraphLibrary - HoloGraphLibrary - https://bitbucket.org/danielnadeau/holographlibrary
-* Jsoup - Jsoup - https://github.com/jhy/jsoup
-* NineOldAndroids - NineOldAndroids - https://github.com/JakeWharton/NineOldAndroids
-* OkHttp - OkHttp - https://github.com/square/okhttp
-* PagerSlidingTabStrip - PagerSlidingTabStrip - https://github.com/astuetz/PagerSlidingTabStrip
-* Paralloid - Paralloid - https://github.com/chrisjenx/Paralloid
-* Picasso - Picasso - https://github.com/square/picasso
-* Retrofit - Retrofit - https://github.com/square/retrofit
-* ShowcaseView - ShowcaseView - https://github.com/amlcurran/ShowcaseView
-* Smoothprogressbar - Smoothprogressbar - https://github.com/castorflex/SmoothProgressBar
-* Timber - Timber - https://github.com/JakeWharton/timber
-* Alexei - alexei - https://github.com/thiagokimo/Alexei
-* BetterPickers - androidBetterpickers - https://github.com/derekbrameyer/android-betterpickers
-* Android-Iconify - androidIconify - https://github.com/JoanZapata/android-iconify
-* StyledDialogs - androidStyledDialogs - https://github.com/inmite/android-styled-dialogs
-* AndroidAnnotations - androidannotations - https://github.com/excilys/androidannotations.git
-* AndroidCountryPicker - androidcountrypicker - https://github.com/roomorama/AndroidCountryPicker
-* AndroidEasingFunctions - androideasingfunctions - https://github.com/daimajia/AnimationEasingFunctions
-* AndroidSlidingUpPanel - androidslidinguppanel - http://github.com/umano/AndroidSlidingUpPanel
-* AndroidViewAnimations - androidviewanimations - https://github.com/daimajia/AndroidViewAnimations
-* AndroidViewHover - androidviewhover - https://github.com/daimajia/AndroidViewHover
-* Caldroid - caldroid - https://github.com/roomorama/Caldroid
-* Calligraphy - calligraphy - https://github.com/chrisjenx/Calligraphy
-* CardsUI - cardsuiForAndroid - https://github.com/nadavfima/cardsui-for-android
-* ColorPickerCollection - colorpickercollection - https://github.com/gabrielemariotti/colorpickercollection
-* foursquare-android-oauth - foursquareAndroidOauth - https://github.com/foursquare/foursquare-android-oauth
-* GreenDao - greendao - https://github.com/greenrobot/greenDAO
-* Gson - gson - https://code.google.com/p/google-gson/
-* Guava - guava - https://code.google.com/p/guava-libraries/
-* Ion - ion - https://github.com/koush/ion
-* Joda-Time - jodaTime - https://github.com/JodaOrg/joda-time
-* LDialogs - ldialogs - https://github.com/lewisjdeane/L-Dialogs
-* Material Menu - materialmenu - https://github.com/balysv/material-menu
-* PayMill - paymill - https://github.com/paymill/paymill-android
-* Android Priority Job Queue (Job Manager) - priorityjobqueue - https://github.com/path/android-priority-jobqueue
-* Rebound - rebound - https://github.com/facebook/rebound
-* RobotoCalendarView - robotocalendarview - https://github.com/marcohc/RobotoCalendarView
-* RxJava-Android - rxJavaAndroid - https://github.com/Netflix/RxJava
-* Snackbar - snackbar - https://github.com/nispok/snackbar
-* SystemBarTint - systembartint - https://github.com/jgilfelt/SystemBarTint
-* TextDrawable - textdrawable - https://github.com/devunwired/textdrawable
+# Libs which are contained in the library
+
+Name | Key | Link
+---- | --- | ----
+ActionBarPullToRefresh | ActionBarPullToRefresh | https://github.com/chrisbanes/ActionBar-PullToRefresh
+ActionBarSherlock | ActionBarSherlock | https://github.com/JakeWharton/ActionBarSherlock
+ActiveAndroid | ActiveAndroid | https://github.com/pardom/ActiveAndroid
+Android Times Square | AndroidTimesSquare | https://github.com/square/android-times-square
+ViewPagerIndicator | AndroidViewPagerIndicator | https://github.com/JakeWharton/Android-ViewPagerIndicator
+Butterknife | Butterknife | https://github.com/JakeWharton/butterknife
+Crouton | Crouton | https://github.com/keyboardsurfer/Crouton
+Dagger | Dagger | https://github.com/square/dagger
+Eventbus | Eventbus | https://github.com/greenrobot/EventBus
+FButton | FButton | https://github.com/hoang8f/android-flat-button
+FloatingActionButton | FloatingActionButton | https://github.com/makovkastar/FloatingActionButton
+HoloGraphLibrary | HoloGraphLibrary | https://bitbucket.org/danielnadeau/holographlibrary
+Jsoup | Jsoup | https://github.com/jhy/jsoup
+NineOldAndroids | NineOldAndroids | https://github.com/JakeWharton/NineOldAndroids
+OkHttp | OkHttp | https://github.com/square/okhttp
+PagerSlidingTabStrip | PagerSlidingTabStrip | https://github.com/astuetz/PagerSlidingTabStrip
+Paralloid | Paralloid | https://github.com/chrisjenx/Paralloid
+Picasso | Picasso | https://github.com/square/picasso
+Retrofit | Retrofit | https://github.com/square/retrofit
+ShowcaseView | ShowcaseView | https://github.com/amlcurran/ShowcaseView
+Smoothprogressbar | Smoothprogressbar | https://github.com/castorflex/SmoothProgressBar
+Timber | Timber | https://github.com/JakeWharton/timber
+Alexei | alexei | https://github.com/thiagokimo/Alexei
+BetterPickers | androidBetterpickers | https://github.com/derekbrameyer/android-betterpickers
+Android-Iconify | androidIconify | https://github.com/JoanZapata/android-iconify
+StyledDialogs | androidStyledDialogs | https://github.com/inmite/android-styled-dialogs
+AndroidAnnotations | androidannotations | https://github.com/excilys/androidannotations.git
+AndroidCountryPicker | androidcountrypicker | https://github.com/roomorama/AndroidCountryPicker
+AndroidEasingFunctions | androideasingfunctions | https://github.com/daimajia/AnimationEasingFunctions
+AndroidSlidingUpPanel | androidslidinguppanel | http://github.com/umano/AndroidSlidingUpPanel
+AndroidViewAnimations | androidviewanimations | https://github.com/daimajia/AndroidViewAnimations
+AndroidViewHover | androidviewhover | https://github.com/daimajia/AndroidViewHover
+Caldroid | caldroid | https://github.com/roomorama/Caldroid
+Calligraphy | calligraphy | https://github.com/chrisjenx/Calligraphy
+CardsUI | cardsuiForAndroid | https://github.com/nadavfima/cardsui-for-android
+ColorPickerCollection | colorpickercollection | https://github.com/gabrielemariotti/colorpickercollection
+foursquare-android-oauth | foursquareAndroidOauth | https://github.com/foursquare/foursquare-android-oauth
+GreenDao | greendao | https://github.com/greenrobot/greenDAO
+Gson | gson | https://code.google.com/p/google-gson/
+Guava | guava | https://code.google.com/p/guava-libraries/
+Ion | ion | https://github.com/koush/ion
+Joda-Time | jodaTime | https://github.com/JodaOrg/joda-time
+LDialogs | ldialogs | https://github.com/lewisjdeane/L-Dialogs
+Material Menu | materialmenu | https://github.com/balysv/material-menu
+PayMill | paymill | https://github.com/paymill/paymill-android
+Android Priority Job Queue (Job Manager) | priorityjobqueue | https://github.com/path/android-priority-jobqueue
+Rebound | rebound | https://github.com/facebook/rebound
+RobotoCalendarView | robotocalendarview | https://github.com/marcohc/RobotoCalendarView
+RxJava-Android | rxJavaAndroid | https://github.com/Netflix/RxJava
+Snackbar | snackbar | https://github.com/nispok/snackbar
+SystemBarTint | systembartint | https://github.com/jgilfelt/SystemBarTint
+TextDrawable | textdrawable | https://github.com/devunwired/textdrawable
