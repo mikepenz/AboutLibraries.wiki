@@ -12,57 +12,57 @@ PostOffice | postoffice | https://github.com/r0adkll/PostOffice
 
 # Libs which are contained in the library
 
-Name | Key | Link | Supported since
+Name | Key | Supported since | Link
 ---- | --- | ---- | ---
-ActionBarPullToRefresh | ActionBarPullToRefresh | https://github.com/chrisbanes/ActionBar-PullToRefresh | ?
-ActionBarSherlock | ActionBarSherlock | https://github.com/JakeWharton/ActionBarSherlock | ?
-ActiveAndroid | ActiveAndroid | https://github.com/pardom/ActiveAndroid | ?
-Android Times Square | AndroidTimesSquare | https://github.com/square/android-times-square | ?
-ViewPagerIndicator | AndroidViewPagerIndicator | https://github.com/JakeWharton/Android-ViewPagerIndicator | ?
-Butterknife | Butterknife | https://github.com/JakeWharton/butterknife | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-Crouton | Crouton | https://github.com/keyboardsurfer/Crouton | ?
-Dagger | Dagger | https://github.com/square/dagger | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-Eventbus | Eventbus | https://github.com/greenrobot/EventBus | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-FButton | FButton | https://github.com/hoang8f/android-flat-button | ?
-FloatingActionButton | FloatingActionButton | https://github.com/makovkastar/FloatingActionButton | ?
-HoloGraphLibrary | HoloGraphLibrary | https://bitbucket.org/danielnadeau/holographlibrary | ?
-Jsoup | Jsoup | https://github.com/jhy/jsoup | ?
-NineOldAndroids | NineOldAndroids | https://github.com/JakeWharton/NineOldAndroids | ?
-OkHttp | OkHttp | https://github.com/square/okhttp | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-PagerSlidingTabStrip | PagerSlidingTabStrip | https://github.com/astuetz/PagerSlidingTabStrip | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-Paralloid | Paralloid | https://github.com/chrisjenx/Paralloid | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-Picasso | Picasso | https://github.com/square/picasso | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-Retrofit | Retrofit | https://github.com/square/retrofit | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-ShowcaseView | ShowcaseView | https://github.com/amlcurran/ShowcaseView | ?
-Smoothprogressbar | Smoothprogressbar | https://github.com/castorflex/SmoothProgressBar | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-Timber | Timber | https://github.com/JakeWharton/timber | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f)
-Alexei | alexei | https://github.com/thiagokimo/Alexei | ?
-BetterPickers | androidBetterpickers | https://github.com/derekbrameyer/android-betterpickers | ?
-Android-Iconify | androidIconify | https://github.com/JoanZapata/android-iconify | ?
-StyledDialogs | androidStyledDialogs | https://github.com/inmite/android-styled-dialogs | ?
-AndroidAnnotations | androidannotations | https://github.com/excilys/androidannotations.git | ?
-AndroidCountryPicker | androidcountrypicker | https://github.com/roomorama/AndroidCountryPicker | ?
-AndroidEasingFunctions | androideasingfunctions | https://github.com/daimajia/AnimationEasingFunctions | ?
-AndroidSlidingUpPanel | androidslidinguppanel | http://github.com/umano/AndroidSlidingUpPanel | ?
-AndroidViewAnimations | androidviewanimations | https://github.com/daimajia/AndroidViewAnimations | ?
-AndroidViewHover | androidviewhover | https://github.com/daimajia/AndroidViewHover | ?
-Caldroid | caldroid | https://github.com/roomorama/Caldroid | ?
-Calligraphy | calligraphy | https://github.com/chrisjenx/Calligraphy | ?
-CardsUI | cardsuiForAndroid | https://github.com/nadavfima/cardsui-for-android | ?
-ColorPickerCollection | colorpickercollection | https://github.com/gabrielemariotti/colorpickercollection | ?
-foursquare-android-oauth | foursquareAndroidOauth | https://github.com/foursquare/foursquare-android-oauth | ?
-GreenDao | greendao | https://github.com/greenrobot/greenDAO | ?
-Gson | gson | https://code.google.com/p/google-gson/ | ?
-Guava | guava | https://code.google.com/p/guava-libraries/ | ?
-Ion | ion | https://github.com/koush/ion | ?
-Joda-Time | jodaTime | https://github.com/JodaOrg/joda-time | ?
-LDialogs | ldialogs | https://github.com/lewisjdeane/L-Dialogs | ?
-Material Menu | materialmenu | https://github.com/balysv/material-menu | ?
-PayMill | paymill | https://github.com/paymill/paymill-android | ?
-Android Priority Job Queue (Job Manager) | priorityjobqueue | https://github.com/path/android-priority-jobqueue | ?
-Rebound | rebound | https://github.com/facebook/rebound | ?
-RobotoCalendarView | robotocalendarview | https://github.com/marcohc/RobotoCalendarView | ?
-RxJava-Android | rxJavaAndroid | https://github.com/Netflix/RxJava | ?
-Snackbar | snackbar | https://github.com/nispok/snackbar | ?
-SystemBarTint | systembartint | https://github.com/jgilfelt/SystemBarTint | ?
-TextDrawable | textdrawable | https://github.com/devunwired/textdrawable | ?
+ActionBarPullToRefresh | ActionBarPullToRefresh | ? | https://github.com/chrisbanes/ActionBar-PullToRefresh
+ActionBarSherlock | ActionBarSherlock | ? | https://github.com/JakeWharton/ActionBarSherlock
+ActiveAndroid | ActiveAndroid | ? | https://github.com/pardom/ActiveAndroid
+Android Times Square | AndroidTimesSquare | ? | https://github.com/square/android-times-square
+ViewPagerIndicator | AndroidViewPagerIndicator | ? | https://github.com/JakeWharton/Android-ViewPagerIndicator
+Butterknife | Butterknife  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/JakeWharton/butterknife
+Crouton | Crouton | ? | https://github.com/keyboardsurfer/Crouton
+Dagger | Dagger  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/square/dagger
+Eventbus | Eventbus  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/greenrobot/EventBus
+FButton | FButton | ? | https://github.com/hoang8f/android-flat-button
+FloatingActionButton | FloatingActionButton | ? | https://github.com/makovkastar/FloatingActionButton
+HoloGraphLibrary | HoloGraphLibrary | ? | https://bitbucket.org/danielnadeau/holographlibrary
+Jsoup | Jsoup | ? | https://github.com/jhy/jsoup
+NineOldAndroids | NineOldAndroids | ? | https://github.com/JakeWharton/NineOldAndroids
+OkHttp | OkHttp  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/square/okhttp
+PagerSlidingTabStrip | PagerSlidingTabStrip  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/astuetz/PagerSlidingTabStrip
+Paralloid | Paralloid  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/chrisjenx/Paralloid
+Picasso | Picasso  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/square/picasso
+Retrofit | Retrofit  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/square/retrofit
+ShowcaseView | ShowcaseView | ? | https://github.com/amlcurran/ShowcaseView
+Smoothprogressbar | Smoothprogressbar  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/castorflex/SmoothProgressBar
+Timber | Timber  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/JakeWharton/timber
+Alexei | alexei | ? | https://github.com/thiagokimo/Alexei
+BetterPickers | androidBetterpickers | ? | https://github.com/derekbrameyer/android-betterpickers
+Android-Iconify | androidIconify | ? | https://github.com/JoanZapata/android-iconify
+StyledDialogs | androidStyledDialogs | ? | https://github.com/inmite/android-styled-dialogs
+AndroidAnnotations | androidannotations | ? | https://github.com/excilys/androidannotations.git
+AndroidCountryPicker | androidcountrypicker | ? | https://github.com/roomorama/AndroidCountryPicker
+AndroidEasingFunctions | androideasingfunctions | ? | https://github.com/daimajia/AnimationEasingFunctions
+AndroidSlidingUpPanel | androidslidinguppanel | ? | http://github.com/umano/AndroidSlidingUpPanel
+AndroidViewAnimations | androidviewanimations | ? | https://github.com/daimajia/AndroidViewAnimations
+AndroidViewHover | androidviewhover | ? | https://github.com/daimajia/AndroidViewHover
+Caldroid | caldroid | ? | https://github.com/roomorama/Caldroid
+Calligraphy | calligraphy | ? | https://github.com/chrisjenx/Calligraphy
+CardsUI | cardsuiForAndroid | ? | https://github.com/nadavfima/cardsui-for-android
+ColorPickerCollection | colorpickercollection | ? | https://github.com/gabrielemariotti/colorpickercollection
+foursquare-android-oauth | foursquareAndroidOauth | ? | https://github.com/foursquare/foursquare-android-oauth
+GreenDao | greendao | ? | https://github.com/greenrobot/greenDAO
+Gson | gson | ? | https://code.google.com/p/google-gson/
+Guava | guava | ? | https://code.google.com/p/guava-libraries/
+Ion | ion | ? | https://github.com/koush/ion
+Joda-Time | jodaTime | ? | https://github.com/JodaOrg/joda-time
+LDialogs | ldialogs | ? | https://github.com/lewisjdeane/L-Dialogs
+Material Menu | materialmenu | ? | https://github.com/balysv/material-menu
+PayMill | paymill | ? | https://github.com/paymill/paymill-android
+Android Priority Job Queue (Job Manager) | priorityjobqueue | ? | https://github.com/path/android-priority-jobqueue
+Rebound | rebound | ? | https://github.com/facebook/rebound
+RobotoCalendarView | robotocalendarview | ? | https://github.com/marcohc/RobotoCalendarView
+RxJava-Android | rxJavaAndroid | ? | https://github.com/Netflix/RxJava
+Snackbar | snackbar | ? | https://github.com/nispok/snackbar
+SystemBarTint | systembartint | ? | https://github.com/jgilfelt/SystemBarTint
+TextDrawable | textdrawable | ? | https://github.com/devunwired/textdrawable
