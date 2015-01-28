@@ -67,3 +67,14 @@ RxJava-Android | rxJavaAndroid | v3.0.4 | https://github.com/Netflix/RxJava
 Snackbar | snackbar | v3.0.3 | https://github.com/nispok/snackbar
 SystemBarTint | systembartint | v.3.0.5, v4.3.7 | https://github.com/jgilfelt/SystemBarTint
 TextDrawable | textdrawable | v.3.0.5, v4.3.7 | https://github.com/devunwired/textdrawable
+Ollie | ollie | v4.5.1 | https://github.com/pardom/Ollie
+Android-AsynchService | androidasynchservice | v4.5.1 | https://github.com/JoanZapata/android-asyncservice
+Android-Universal-Image-Loader | androiduniversalimageloader | v4.5.1 | https://github.com/nostra13/Android-Universal-Image-Loader
+DynamicRecyclerView | dynamicrecyclerview | v4.5.1 | https://github.com/ismoli/DynamicRecyclerView
+WilliamChart | williamchart | v4.5.1 | https://github.com/diogobernardino/WilliamChart
+RecyclerView-Animators | recyclerviewanimators | v4.5.1 | https://github.com/wasabeef/recyclerview-animators
+MaterialRangeBar | materialrangebar | v4.5.1 | https://github.com/oli107/material-range-bar
+ErrorView | errorview | v4.5.1 | https://github.com/xiprox/ErrorView
+rxJava | rxjava | v4.5.1 | https://github.com/ReactiveX/RxJava
+rxAndroid | rxAndroid | v4.5.1 | https://github.com/ReactiveX/RxAndroid
+Android-RoundCornerProgressbar | androidroundcornerprogressbar | v4.5.1 | https://github.com/akexorcist/Android-RoundCornerProgressBar
