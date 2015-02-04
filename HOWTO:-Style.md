@@ -1,0 +1,29 @@
+Just overwrite the colors within your colors.xml
+
+##colors.xml:
+```xml
+    <!-- Theme DEFAULT colors -->
+    <color name="theme_default_primary">#536dfe</color>
+    <color name="theme_default_primary_dark">#3f51b5</color>
+    <color name="theme_accent">#ff4081</color>
+    <color name="theme_window_background">#ECECEC</color>
+
+    <!-- AboutLibraries DEFAULT colors -->
+    <color name="about_libraries_card">#FAFAFA</color>
+    <color name="about_libraries_title_openSource">#212121</color>
+    <color name="about_libraries_text_openSource">#727272</color>
+    <color name="about_libraries_dividerDark_openSource">#AAA</color>
+    <color name="about_libraries_dividerLight_openSource">#DADADA</color>
+```
+##colors.xml dark:
+```xml
+    <!-- Theme DEFAULT colors -->
+    <color name="theme_window_background">#303030</color>
+
+    <!-- AboutLibraries DEFAULT colors -->
+    <color name="about_libraries_card">#666666</color>
+    <color name="about_libraries_title_openSource">#ffffffff</color>
+    <color name="about_libraries_text_openSource">#DEDEDE</color>
+    <color name="about_libraries_dividerDark_openSource">#303030</color>
+    <color name="about_libraries_dividerLight_openSource">#303030</color>
+```
