@@ -51,6 +51,7 @@ Caldroid | caldroid | v1.5.0 | https://github.com/roomorama/Caldroid
 Calligraphy | calligraphy | v2.3.1 | https://github.com/chrisjenx/Calligraphy
 CardsUI | cardsuiForAndroid | v1.5.0 | https://github.com/nadavfima/cardsui-for-android
 ColorPickerCollection | colorpickercollection | v.3.0.5, v4.3.7 | https://github.com/gabrielemariotti/colorpickercollection
+CommonsIO | commonsio | v4.6.0 | http://commons.apache.org/proper/commons-io
 foursquare-android-oauth | foursquareAndroidOauth | v3.0.2 | https://github.com/foursquare/foursquare-android-oauth
 GreenDao | greendao | v2.3.1 | https://github.com/greenrobot/greenDAO
 Gson | gson | v3.0.2 | https://code.google.com/p/google-gson/
@@ -65,9 +66,11 @@ Rebound | rebound | v.3.0.5, v4.3.7 | https://github.com/facebook/rebound
 RobotoCalendarView | robotocalendarview | v.3.0.5, v4.3.7 | https://github.com/marcohc/RobotoCalendarView
 RxJava-Android | rxJavaAndroid | v3.0.4 | https://github.com/Netflix/RxJava
 Snackbar | snackbar | v3.0.3 | https://github.com/nispok/snackbar
+SugarORM | sugarorm | v4.6.0 | http://satyan.github.io/sugar/
 SystemBarTint | systembartint | v.3.0.5, v4.3.7 | https://github.com/jgilfelt/SystemBarTint
 TextDrawable | textdrawable | v.3.0.5, v4.3.7 | https://github.com/devunwired/textdrawable
 Ollie | ollie | v4.5.1 | https://github.com/pardom/Ollie
+Otto | otto | v4.6.0 | https://square.github.io/otto/
 Android-AsynchService | androidasynchservice | v4.5.1 | https://github.com/JoanZapata/android-asyncservice
 Android-Universal-Image-Loader | androiduniversalimageloader | v4.5.1 | https://github.com/nostra13/Android-Universal-Image-Loader
 DynamicRecyclerView | dynamicrecyclerview | v4.5.1 | https://github.com/ismoli/DynamicRecyclerView
