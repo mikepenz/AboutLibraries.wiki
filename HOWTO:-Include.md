@@ -4,20 +4,9 @@ as maven dependency in AndroidStudio.
 ###Using Maven
 The AboutLibraries Library is pushed to [Maven Central](http://search.maven.org/#search|ga|1|g%3A%22com.mikepenz.aboutlibraries%22), so you just need to add the following dependency to your `build.gradle`.
 
-```javascript
-dependencies {
-    compile 'com.mikepenz.aboutlibraries:library:4.x.y@aar'
-    compile 'com.android.support:support-v4:21.0.0'
-    compile 'com.android.support:appcompat-v7:21.0.0'
-    compile 'com.android.support:cardview-v7:21.0.0'
-    compile 'com.android.support:recyclerview-v7:21.0.0'
-}
-```
-
-###Use without newest support libraries
-```javascript
-dependencies {
-    compile 'com.tundem.aboutlibraries:library:3.x.y@aar'
+```gradle
+compile('com.mikepenz.aboutlibraries:library:x.y.z@aar') {
+    transitive = true
 }
 ```
 
