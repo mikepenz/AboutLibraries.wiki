@@ -18,6 +18,7 @@ ActionBarPullToRefresh | ActionBarPullToRefresh | v2.1.1 | https://github.com/ch
 ActionBarSherlock | ActionBarSherlock | v1.0.0 | https://github.com/JakeWharton/ActionBarSherlock
 ActiveAndroid | ActiveAndroid | v1.5.0 | https://github.com/pardom/ActiveAndroid
 Android Times Square | AndroidTimesSquare | v3.0.2 | https://github.com/square/android-times-square
+Android-FlowLayout | AndroidFlowLayout | v5.0.0 | https://github.com/ApmeM/android-flowlayout
 ViewPagerIndicator | AndroidViewPagerIndicator | v3.0.2 | https://github.com/JakeWharton/Android-ViewPagerIndicator
 Butterknife | Butterknife  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/JakeWharton/butterknife
 Crouton | Crouton | v2.0.0 | https://github.com/keyboardsurfer/Crouton
@@ -25,6 +26,7 @@ Dagger | Dagger  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/co
 Eventbus | Eventbus  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/greenrobot/EventBus
 FButton | FButton | v1.5.0 | https://github.com/hoang8f/android-flat-button
 FloatingActionButton | FloatingActionButton | v.3.0.5, v4.3.7 | https://github.com/makovkastar/FloatingActionButton
+HelloCharts | HelloCharts | v5.0.0 | https://github.com/lecho/hellocharts-android
 HoloGraphLibrary | HoloGraphLibrary | v1.5.0 | https://bitbucket.org/danielnadeau/holographlibrary
 Jackson | Jackson | v4.4.0 | https://github.com/FasterXML/jackson-core
 Jsoup | Jsoup | v.3.0.5, v4.3.7 | https://github.com/jhy/jsoup
