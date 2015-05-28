@@ -23,6 +23,7 @@ ViewPagerIndicator | AndroidViewPagerIndicator | v3.0.2 | https://github.com/Jak
 Butterknife | Butterknife  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/JakeWharton/butterknife
 Crouton | Crouton | v2.0.0 | https://github.com/keyboardsurfer/Crouton
 Dagger | Dagger  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/square/dagger
+Dagger2 | Dagger2  | v.5.0.1 | https://github.com/google/dagger
 Eventbus | Eventbus  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/greenrobot/EventBus
 FButton | FButton | v1.5.0 | https://github.com/hoang8f/android-flat-button
 FloatingActionButton | FloatingActionButton | v.3.0.5, v4.3.7 | https://github.com/makovkastar/FloatingActionButton
@@ -30,6 +31,7 @@ HelloCharts | HelloCharts | v5.0.0 | https://github.com/lecho/hellocharts-androi
 HoloGraphLibrary | HoloGraphLibrary | v1.5.0 | https://bitbucket.org/danielnadeau/holographlibrary
 Jackson | Jackson | v4.4.0 | https://github.com/FasterXML/jackson-core
 Jsoup | Jsoup | v.3.0.5, v4.3.7 | https://github.com/jhy/jsoup
+MPAndroidChart | MPAndroidChart | v5.0.1 | https://github.com/PhilJay/MPAndroidChart
 NineOldAndroids | NineOldAndroids | v1.5.0 | https://github.com/JakeWharton/NineOldAndroids
 OkHttp | OkHttp  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/square/okhttp
 PagerSlidingTabStrip | PagerSlidingTabStrip  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/astuetz/PagerSlidingTabStrip
