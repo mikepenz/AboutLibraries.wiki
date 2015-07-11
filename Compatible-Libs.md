@@ -17,11 +17,13 @@ Name | Key | Supported since | Link
 ActionBarPullToRefresh | ActionBarPullToRefresh | v2.1.1 | https://github.com/chrisbanes/ActionBar-PullToRefresh
 ActionBarSherlock | ActionBarSherlock | v1.0.0 | https://github.com/JakeWharton/ActionBarSherlock
 ActiveAndroid | ActiveAndroid | v1.5.0 | https://github.com/pardom/ActiveAndroid
+AdjustableImageView | AdjustableImageView | v5.0.7 | https://github.com/nuuneoi/AdjustableImageView
 Android Times Square | AndroidTimesSquare | v3.0.2 | https://github.com/square/android-times-square
 Android-FlowLayout | AndroidFlowLayout | v5.0.0 | https://github.com/ApmeM/android-flowlayout
 ViewPagerIndicator | AndroidViewPagerIndicator | v3.0.2 | https://github.com/JakeWharton/Android-ViewPagerIndicator
 Butterknife | Butterknife  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/JakeWharton/butterknife
 BottomSheet | BottomSheet | v5.0.3 | https://github.com/soarcn/BottomSheet
+CircleImageView | CircleImageView | v5.0.7 | https://github.com/hdodenhof/CircleImageView
 Crouton | Crouton | v2.0.0 | https://github.com/keyboardsurfer/Crouton
 Dagger | Dagger  | v.2.0.3 [965b0](https://github.com/mikepenz/AboutLibraries/commit/965b0159021c309ffff191dec8eb11af6952003f) | https://github.com/square/dagger
 Dagger2 | Dagger2  | v.5.0.1 | https://github.com/google/dagger
@@ -31,6 +33,7 @@ FloatingActionButton | FloatingActionButton | v.3.0.5, v4.3.7 | https://github.c
 Gson-JodaTime-Serialisers | gsonjodatimeserialisers | v5.0.3 | https://github.com/gkopff/gson-jodatime-serialisers
 HelloCharts | HelloCharts | v5.0.0 | https://github.com/lecho/hellocharts-android
 HoloGraphLibrary | HoloGraphLibrary | v1.5.0 | https://bitbucket.org/danielnadeau/holographlibrary
+Icepick | Icepick | v5.0.7 | https://github.com/frankiesardo/icepick
 Jackson | Jackson | v4.4.0 | https://github.com/FasterXML/jackson-core
 JodaTime-Android | jodatimeandroid | v5.0.3 | https://github.com/dlew/joda-time-android
 Jsoup | Jsoup | v.3.0.5, v4.3.7 | https://github.com/jhy/jsoup
