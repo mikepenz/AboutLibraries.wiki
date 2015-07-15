@@ -18,6 +18,7 @@ ActionBarPullToRefresh | ActionBarPullToRefresh | v2.1.1 | https://github.com/ch
 ActionBarSherlock | ActionBarSherlock | v1.0.0 | https://github.com/JakeWharton/ActionBarSherlock
 ActiveAndroid | ActiveAndroid | v1.5.0 | https://github.com/pardom/ActiveAndroid
 AdjustableImageView | AdjustableImageView | v5.0.7 | https://github.com/nuuneoi/AdjustableImageView
+AndroidRandomColor | AndroidRandomColor | v5.0.8 | https://github.com/lzyzsd/AndroidRandomColor
 Android Times Square | AndroidTimesSquare | v3.0.2 | https://github.com/square/android-times-square
 Android-FlowLayout | AndroidFlowLayout | v5.0.0 | https://github.com/ApmeM/android-flowlayout
 ViewPagerIndicator | AndroidViewPagerIndicator | v3.0.2 | https://github.com/JakeWharton/Android-ViewPagerIndicator
@@ -72,6 +73,9 @@ Ion | ion | v2.3.1 | https://github.com/koush/ion
 Joda-Time | jodaTime | v1.5.0 | https://github.com/JodaOrg/joda-time
 LDialogs | ldialogs | v.3.0.5, v4.3.7 | https://github.com/lewisjdeane/L-Dialogs
 Material Menu | materialmenu | v.3.0.5, v4.0.0 | https://github.com/balysv/material-menu
+MaterialishProgress | MaterialishProgress | v5.0.8 | https://github.com/pnikosis/materialish-progress
+MarkView | MarkView | v5.0.8 | https://github.com/xiprox/MarkView
+NanoTasks | NanoTasks | v5.0.8 | https://github.com/fabiendevos/nanotasks
 PayMill | paymill | v2.3.1 | https://github.com/paymill/paymill-android
 Android Priority Job Queue (Job Manager) | priorityjobqueue | v2.3.1 | https://github.com/path/android-priority-jobqueue
 Rebound | rebound | v.3.0.5, v4.3.7 | https://github.com/facebook/rebound
@@ -88,7 +92,9 @@ Android-AsynchService | androidasynchservice | v4.5.1 | https://github.com/JoanZ
 Android-Universal-Image-Loader | androiduniversalimageloader | v4.5.1 | https://github.com/nostra13/Android-Universal-Image-Loader
 DynamicRecyclerView | dynamicrecyclerview | v4.5.1 | https://github.com/ismoli/DynamicRecyclerView
 WilliamChart | williamchart | v4.5.1 | https://github.com/diogobernardino/WilliamChart
+Realm | Realm | v5.0.8 | https://github.com/realm/realm-java
 RecyclerView-Animators | recyclerviewanimators | v4.5.1 | https://github.com/wasabeef/recyclerview-animators
+RecyclerRenderers | RecyclerRenderers | v5.0.8 | https://github.com/ppamorim/RecyclerRenderers
 MaterialRangeBar | materialrangebar | v4.5.1 | https://github.com/oli107/material-range-bar
 ErrorView | errorview | v4.5.1 | https://github.com/xiprox/ErrorView
 rxJava | rxjava | v4.5.1 | https://github.com/ReactiveX/RxJava
