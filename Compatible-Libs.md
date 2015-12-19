@@ -4,6 +4,7 @@ Name | Key | Link
 ---- | --- | ----
 AboutLibraries | aboutlibraries | https://github.com/mikepenz/AboutLibraries
 AnimatedHeaderGridView | animatedheadergridview | https://github.com/mikepenz/AnimatedGridView
+BetterImageView | betterimageview | https://github.com/wKovacs64/BetterImageView
 ckChangeLog | ckchangelog | https://github.com/cketti/ckChangeLog
 EditMail | editmail | https://github.com/rekire/EditMail
 Crouton | (pull request pending) | https://github.com/keyboardsurfer/Crouton
