@@ -76,6 +76,7 @@ LDialogs | ldialogs | v.3.0.5, v4.3.7 | https://github.com/lewisjdeane/L-Dialogs
 Material Menu | materialmenu | v.3.0.5, v4.0.0 | https://github.com/balysv/material-menu
 MaterialishProgress | MaterialishProgress | v5.0.8 | https://github.com/pnikosis/materialish-progress
 MarkView | MarkView | v5.0.8 | https://github.com/xiprox/MarkView
+Magister.java | magisterjava | v5.3.5 | https://github.com/iLexiconn/Magister.java
 NanoTasks | NanoTasks | v5.0.8 | https://github.com/fabiendevos/nanotasks
 PayMill | paymill | v2.3.1 | https://github.com/paymill/paymill-android
 Android Priority Job Queue (Job Manager) | priorityjobqueue | v2.3.1 | https://github.com/path/android-priority-jobqueue
