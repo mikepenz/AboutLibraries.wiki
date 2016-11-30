@@ -1,4 +1,4 @@
-Just create a new ressources file in your values folder and define the required information.
+Just create a new resources file in your values folder and define the required information.
 
 You can find a sample in one of my other open source projects here: [LINK](https://github.com/mikepenz/AnimatedGridView/blob/master/library/src/main/res/values/info_strings.xml)
 
