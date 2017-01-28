@@ -66,3 +66,9 @@ Or you just overwrite the colors:
 <color name="about_libraries_dividerDark_openSource_dark">#303030</color>
 <color name="about_libraries_dividerLight_openSource_dark">#303030</color>
 ```
+
+### Please note
+
+To change the background color of the page (not `about_libraries_window_background`), use `android:windowBackground` like so:
+
+    <item name="android:windowBackground">@color/custom_color</item>
