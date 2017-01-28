@@ -34,7 +34,7 @@ You can also define the colors in your theme if you set those attributes:
 
 ### Please note
 
-To change the background color of the page (not `about_libraries_window_background`), use `android:windowBackground` like so:
+To change the background color of the page use `android:windowBackground` (not `about_libraries_window_background`) like so:
 
     <item name="android:windowBackground">@color/custom_color</item>
 
