@@ -1,7 +1,7 @@
 Right now the easiest method to include the AboutLibraries library in your application, is to add it
 as maven dependency in AndroidStudio.
 
-###Using Maven
+### Using Maven
 The AboutLibraries Library is pushed to [Maven Central](http://search.maven.org/#search|ga|1|g%3A%22com.mikepenz%22), so you just need to add the following dependency to your `build.gradle`.
 
 ```gradle
@@ -10,6 +10,6 @@ compile('com.mikepenz:aboutlibraries:x.y.z@aar') {
 }
 ```
 
-###Local copy
+### Local copy
 If you can't include it as maven dependency, you can also download this GitHub repo and copy the library folder
 to your project.
