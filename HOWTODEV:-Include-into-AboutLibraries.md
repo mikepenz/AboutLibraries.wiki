@@ -11,7 +11,7 @@ They are equal, just with a tiny difference: change *define_* to *define_int_*
 
 And create a pull request here.
 
-###Sample *_strings.xml (ActionBarSherlock)
+### Sample *_strings.xml (ActionBarSherlock)
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
