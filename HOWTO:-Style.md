@@ -40,7 +40,7 @@ To change the background color of the page use `android:windowBackground` (not `
 
 Or you just overwrite the colors:
 
-##colors.xml:
+## colors.xml:
 ```xml
 <!-- Theme DEFAULT colors -->
 <color name="colorPrimary">#2196F3</color>
@@ -56,7 +56,7 @@ Or you just overwrite the colors:
 <color name="about_libraries_dividerDark_openSource">#AAA</color>
 <color name="about_libraries_dividerLight_openSource">#DADADA</color>
 ```
-##colors.xml dark:
+## colors.xml dark:
 ```xml
 <!-- Theme DEFAULT colors -->
 <color name="colorPrimary">#2196F3</color>
