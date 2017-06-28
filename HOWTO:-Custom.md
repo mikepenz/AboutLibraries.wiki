@@ -5,7 +5,7 @@ because without this information the lib won't be able to find external informat
 those included in the lib itself.
 
 ```java
-Libs libs = Libs.getInstance(getActivity(), R.string.class.getFields());
+Libs libs = Libs(context, Libs.toStringArray(R.string.class.getFields()));
 ```
 
 After you've got your instance, you can query the libs object and get the libs you need.
