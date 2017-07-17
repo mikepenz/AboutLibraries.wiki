@@ -1,3 +1,5 @@
+# WARNING this is a bit outdated, check out the res folder for all
+
 # Libs which are natively supported
 
 Name | Key | Link
@@ -10,6 +12,7 @@ EditMail | editmail | https://github.com/rekire/EditMail
 Crouton | (pull request pending) | https://github.com/keyboardsurfer/Crouton
 FButton | (pull request pending) | https://github.com/hoang8f/android-flat-button
 PostOffice | postoffice | https://github.com/r0adkll/PostOffice
+SlideUp | slideup | https://github.com/mancj/SlideUp-Android
 
 # Libs which are contained in the library
 
