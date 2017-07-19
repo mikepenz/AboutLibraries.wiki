@@ -37,7 +37,7 @@ You can also define the colors in your theme if you set those attributes:
 </item>
 ```
 
-**Hint**: This list might not contain all available theme attributes. To get a full list of available attributes have a look at the [attrs.xml] source file.(https://github.com/mikepenz/AboutLibraries/blob/master/library/src/main/res/values/attrs.xml)
+**Hint**: This list might not contain all available theme attributes. To get a full list of available attributes have a look at the [attrs.xml](https://github.com/mikepenz/AboutLibraries/blob/master/library/src/main/res/values/attrs.xml)  source file.
 
 ### Please note
 
