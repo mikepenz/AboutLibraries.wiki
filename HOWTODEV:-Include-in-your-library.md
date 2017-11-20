@@ -4,6 +4,23 @@ You can find a sample in one of my other open source projects here: [LINK](https
 
 For the lazy ones here i've created a tiny tool to build the definition files: [Definition-File-Builder](http://def-builder.mikepenz.com/)
 
+#### Library version extraction using Gradle
+You should consider using Grade to [extract version name to String resource](https://medium.com/@manas/manage-your-android-app-s-versioncode-versionname-with-gradle-7f9c5dcf09bf) instead of hard-coding the value into XML. 
+```Gradle
+// lib/build.gradle
+buildTypes {
+  debug {
+    versionNameSuffix ".debug"
+    resValue "string", "app_version",
+             "${defaultConfig.versionName}${versionNameSuffix}"
+  }
+  release {
+    resValue “string”, “app_version”,
+             “${defaultConfig.versionName}”
+  }
+}
+```
+
 For those familiar with pull requests. Just try and create a pull request for your favorite library,
 with some luck (and perhaps a small description in your pull request :D) the dev will include it.
 If not you can create the pull request at the AboutLibraries repo. See the note over here: [LINK](https://github.com/mikepenz/AboutLibraries/wiki/HOWTODEV:-Include-definition-file-into-AboutLibraries)
